@@ -43,4 +43,4 @@ yarn process
 # Support checklist
 The `edgeware-watcher` supports the following identity attestation events
 
-* (Github attestations)(https://github.com/hicommonwealth/edgeware-watcher/wiki/GitHub-Attestations)
+* [Github attestations](https://github.com/hicommonwealth/edgeware-watcher/wiki/GitHub-Attestations)
