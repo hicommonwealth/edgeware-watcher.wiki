@@ -78,4 +78,5 @@ let identityHash = blake2AsHex(
 
 # Support checklist
 The `edgeware-watcher` supports the following identity attestation events
-[x] - Github attestations
+
+* Github attestations
